@@ -1,0 +1,877 @@
+<!DOCTYPE html>
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Meta-Tags (Optimiert für Westerstede, Oldenburg & Ammerland) -->
+    <title>WST Autoaufbereitung | Professionelle Fahrzeugpflege in Westerstede & Oldenburg</title>
+    <meta name="description" content="WST Autoaufbereitung – Professionelle Autopflege von Hand in 26655 Westerstede, nur 20 Minuten von Oldenburg entfernt. Handwäsche, Politur, Innenraumreinigung & Komplettpakete.">
+    <meta name="keywords" content="Autoaufbereitung Westerstede, Autoaufbereitung Oldenburg, Fahrzeugpflege Ammerland, Autopolitur, Innenraumreinigung, Handwäsche, Murat Zurna, WST Autoaufbereitung">
+    <meta name="author" content="WST Autoaufbereitung - Murat Zurna">
+    <meta name="robots" content="index, follow">
+
+    <!-- OpenGraph Tags für Social Media & WhatsApp Vorschau -->
+    <meta property="og:title" content="WST Autoaufbereitung – Professionelle Autopflege von Hand">
+    <meta property="og:description" content="Exklusive Fahrzeugaufbereitung in Westerstede & Raum Oldenburg. Jetzt Termin per Telefon oder WhatsApp anfragen.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="de_DE">
+
+    <!-- Strukturierte Daten (Schema.org LocalBusiness) für lokales Google SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "AutoWash",
+      "name": "WST Autoaufbereitung",
+      "description": "Professionelle Autopflege von Hand in Westerstede – Handwäsche, 3-Schicht Politur, intensive Innenraumreinigung und Fahrzeugaufbereitung für Westerstede, Oldenburg und das Ammerland.",
+      "founder": {
+        "@type": "Person",
+        "name": "Murat Zurna"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Langebrügger Straße 14",
+        "addressLocality": "Westerstede",
+        "postalCode": "26655",
+        "addressRegion": "Niedersachsen",
+        "addressCountry": "DE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 53.2554,
+        "longitude": 7.9267
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Westerstede" },
+        { "@type": "City", "name": "Oldenburg" },
+        { "@type": "AdministrativeArea", "name": "Ammerland" }
+      ],
+      "telephone": "+4915228122562",
+      "priceRange": "€€",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "08:00",
+          "closes": "18:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": "Saturday",
+          "opens": "09:00",
+          "closes": "14:00"
+        }
+      ],
+      "sameAs": [
+        "https://www.instagram.com/wst.autoaufbereitung/",
+        "https://www.facebook.com/wst.autoaufbereitung"
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS CDN (Für schnelles, modernes Styling) -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS für Corporate Design (Tiefschwarz, Gold-Creme-Gradient, 100% DSGVO-konforme System-Fonts) -->
+    <style>
+        :root {
+            --bg-primary: #080808;
+            --bg-card: #111111;
+            --bg-card-hover: #171717;
+            --gold-start: #E2C13A;
+            --gold-mid: #F3DF8A;
+            --gold-end: #FDF5D2;
+        }
+
+        body {
+            background-color: var(--bg-primary);
+            color: #FFFFFF;
+            /* 100% DSGVO-konforme moderne System-Schriftarten ohne externe Server-Anfragen */
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+            overflow-x: hidden;
+        }
+
+        /* Edler Gold-Creme Farbverlauf passend zum Logo & Flyer */
+        .text-gold-gradient {
+            background: linear-gradient(90deg, var(--gold-start) 0%, var(--gold-mid) 55%, var(--gold-end) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .bg-gold-gradient {
+            background: linear-gradient(135deg, var(--gold-start) 0%, var(--gold-mid) 55%, var(--gold-end) 100%);
+            color: #080808;
+        }
+
+        .bg-gold-gradient:hover {
+            background: linear-gradient(135deg, #eccb45 0%, #f8e69b 55%, #ffffff 100%);
+            transform: translateY(-1px);
+        }
+
+        .border-gold-subtle {
+            border-color: rgba(226, 193, 58, 0.25);
+        }
+
+        /* Goldene Trennlinien wie auf der Flyer-Rückseite */
+        .divider-line {
+            height: 1px;
+            background: linear-gradient(90deg, transparent 0%, rgba(226, 193, 58, 0.6) 50%, transparent 100%);
+        }
+
+        .divider-line-left {
+            height: 1px;
+            background: linear-gradient(90deg, rgba(226, 193, 58, 0.7) 0%, rgba(253, 245, 210, 0.1) 100%);
+        }
+
+        .divider-line-right {
+            height: 1px;
+            background: linear-gradient(270deg, rgba(226, 193, 58, 0.7) 0%, rgba(253, 245, 210, 0.1) 100%);
+        }
+
+        /* Sanfter Schein hinter dem Logo */
+        .hero-glow {
+            background: radial-gradient(circle at center, rgba(226, 193, 58, 0.12) 0%, rgba(8, 8, 8, 0) 68%);
+        }
+
+        /* Modal Animation */
+        .modal-backdrop {
+            background-color: rgba(0, 0, 0, 0.85);
+            backdrop-filter: blur(6px);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-[#E2C13A] selection:text-[#080808]">
+
+    <!-- =====================================================================
+         1. STICKY NAVIGATION
+         ===================================================================== -->
+    <header class="sticky top-0 z-40 bg-[#080808]/95 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 sm:h-20">
+                <!-- Markenname links -->
+                <a href="#top" class="flex items-center gap-3 group">
+                    <div class="w-2 h-8 rounded-full bg-gold-gradient"></div>
+                    <div>
+                        <span class="block font-extrabold tracking-wider text-base sm:text-lg text-white group-hover:text-[#F3DF8A] transition">
+                            WST AUTOAUFBEREITUNG
+                        </span>
+                        <span class="block text-[10px] sm:text-xs tracking-[0.2em] text-neutral-400 uppercase">
+                            Westerstede &bull; Oldenburg
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation -->
+                <nav class="hidden md:flex items-center space-x-8 text-sm font-medium text-neutral-300">
+                    <a href="#leistungen" class="hover:text-[#E2C13A] transition py-2">Leistungen & Preise</a>
+                    <a href="#galerie" class="hover:text-[#E2C13A] transition py-2">Unsere Arbeit</a>
+                    <a href="#qualitaet" class="hover:text-[#E2C13A] transition py-2">Über uns</a>
+                    <a href="#kontakt" class="hover:text-[#E2C13A] transition py-2">Anfahrt & Kontakt</a>
+                </nav>
+
+                <!-- Direkter Anruf Button & Mobile Menu Toggle -->
+                <div class="flex items-center gap-3">
+                    <a href="tel:+4915228122562" class="bg-gold-gradient font-bold text-xs sm:text-sm px-4 py-2.5 rounded-xl shadow-lg shadow-[#E2C13A]/10 transition flex items-center gap-2">
+                        <!-- Telefon Icon SVG -->
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                        <span class="hidden sm:inline">01522 8122562</span>
+                        <span class="sm:hidden">Anrufen</span>
+                    </a>
+
+                    <!-- Mobile Menü Button -->
+                    <button id="mobileMenuBtn" aria-label="Menü öffnen" class="md:hidden p-2.5 rounded-xl bg-white/5 border border-white/10 text-neutral-200 hover:text-white">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Ausklappbares Mobile Menü -->
+        <div id="mobileMenu" class="hidden md:hidden bg-[#0E0E0E] border-b border-white/10 px-4 pt-2 pb-5 space-y-2">
+            <a href="#leistungen" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-neutral-200 hover:bg-white/5 hover:text-[#E2C13A]">Leistungen & Preise</a>
+            <a href="#galerie" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-neutral-200 hover:bg-white/5 hover:text-[#E2C13A]">Unsere Arbeit</a>
+            <a href="#qualitaet" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-neutral-200 hover:bg-white/5 hover:text-[#E2C13A]">Über uns</a>
+            <a href="#kontakt" class="mobile-link block px-4 py-3 rounded-xl text-base font-medium text-neutral-200 hover:bg-white/5 hover:text-[#E2C13A]">Anfahrt & Kontakt</a>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. WILLKOMMEN / HERO-BEREICH (Mit Logo & SEO-Fokus)
+         ===================================================================== -->
+    <section id="top" class="relative pt-10 pb-20 sm:pt-16 sm:pb-28 hero-glow">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            
+            <!-- LOGO-EINBINDUNG:
+                 HINWEIS: Lege deine originale 'logo.svg' einfach in denselben Ordner wie diese index.html.
+                 Falls 'logo.svg' noch nicht vorhanden ist, zeigt der onerror-Fallback automatisch eine edle Vektor-Silhouette an! -->
+            <div class="max-w-2xl mx-auto mb-8 sm:mb-10">
+                <img 
+                    src="logo.svg" 
+                    alt="WST Autoaufbereitung Logo – Professionelle Autopflege von Hand" 
+                    class="w-full h-auto max-h-56 mx-auto object-contain"
+                    onerror="this.style.display='none'; document.getElementById('svg-logo-fallback').classList.remove('hidden');"
+                >
+                
+                <!-- Stilvoller SVG-Fallback für die Live-Vorschau (wird ausgeblendet, sobald deine logo.svg im Ordner liegt) -->
+                <div id="svg-logo-fallback" class="hidden py-2">
+                    <svg viewBox="0 0 800 220" class="w-full max-w-xl mx-auto h-auto" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="carGoldGrad" x1="0%" y1="50%" x2="100%" y2="50%">
+                                <stop offset="0%" stop-color="#FDF5D2"/>
+                                <stop offset="35%" stop-color="#E2C13A"/>
+                                <stop offset="75%" stop-color="#F7E79C"/>
+                                <stop offset="100%" stop-color="#FFFFFF"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Dynamische Fahrzeug-Silhouette -->
+                        <path d="M40 135 C 140 85, 290 95, 430 85 C 475 82, 515 65, 535 48 C 460 32, 340 28, 225 85 C 330 22, 465 18, 575 45 C 635 60, 700 68, 755 72 C 675 78, 575 88, 465 122 C 565 98, 665 88, 770 86 C 725 94, 695 104, 710 116 C 640 110, 560 114, 480 128 C 540 105, 575 75, 550 56 C 500 95, 385 112, 230 110 C 145 109, 85 118, 40 135 Z" fill="url(#carGoldGrad)"/>
+                        <!-- Hauptschriftzug -->
+                        <text x="400" y="176" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="44" letter-spacing="3">WST AUTOAUFBEREITUNG</text>
+                        <!-- Unterzeile -->
+                        <text x="400" y="205" text-anchor="middle" fill="#E5E5E5" font-family="system-ui, -apple-system, sans-serif" font-weight="400" font-size="16" letter-spacing="3.5">PROFESSIONELLE AUTOPFLEGE VON HAND | MURAT ZURNA</text>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Google Bewertungs-Badge -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/5 border border-gold-subtle text-xs sm:text-sm text-neutral-200 mb-6">
+                <span class="text-[#E2C13A] tracking-wider">★★★★★</span>
+                <span class="font-semibold text-white">5,0 Sterne</span>
+                <span class="text-neutral-400">bei Google Bewertungen</span>
+            </div>
+
+            <!-- SEO-optimierte H1-Hauptüberschrift -->
+            <h1 class="text-2xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight mb-6">
+                Professionelle <span class="text-gold-gradient">Autoaufbereitung</span> in Westerstede &amp; Raum Oldenburg
+            </h1>
+
+            <!-- Einleitungstext mit regionalem Bezug -->
+            <p class="max-w-2xl mx-auto text-base sm:text-lg text-neutral-300 leading-relaxed mb-10">
+                Gründliche Fahrzeugpflege von Hand – von der schonenden Heißwasser-Handwäsche über mehrstufige Lackpolituren bis zur tiefenreinen Innenraumaufbereitung. Direkt in <strong class="text-white font-semibold">26655 Westerstede</strong>, nur rund 20 Minuten über die A28 von <strong class="text-white font-semibold">Oldenburg</strong> entfernt.
+            </p>
+
+            <!-- Call-to-Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="tel:+4915228122562" class="w-full sm:w-auto bg-gold-gradient font-bold text-base px-8 py-4 rounded-2xl shadow-xl shadow-[#E2C13A]/15 transition flex items-center justify-center gap-3">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/></svg>
+                    <span>Jetzt Termin anfragen</span>
+                </a>
+
+                <a href="https://wa.me/4915228122562?text=Hallo%20WST%20Autoaufbereitung%2C%20ich%20interessiere%20mich%20f%C3%BCr%20eine%20Fahrzeugaufbereitung." target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-[#141414] hover:bg-[#1E1E1E] text-white border border-gold-subtle font-semibold text-base px-8 py-4 rounded-2xl transition flex items-center justify-center gap-3">
+                    <!-- WhatsApp Icon SVG -->
+                    <svg class="w-5 h-5 text-[#E2C13A] fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                    <span>Per WhatsApp schreiben</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. LEISTUNGEN & PREISE (1:1 wie auf dem Flyer gestaltet)
+         ===================================================================== -->
+    <section id="leistungen" class="py-16 sm:py-24 bg-[#0B0B0B] border-y border-white/5">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#E2C13A]">Übersicht &amp; Pakete</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Unsere Leistungen &amp; Preise</h2>
+                <p class="text-neutral-400 mt-3 text-sm sm:text-base max-w-xl mx-auto">
+                    Ob schnelle Auffrischung, Leasingrückgabe oder tiefgehende Lackkorrektur – wir pflegen Ihr Fahrzeug mit höchster Sorgfalt von Hand.
+                </p>
+            </div>
+
+            <!-- KATEGORIE 1: AUSSENREINIGUNG -->
+            <div class="mb-14">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="flex-1 divider-line-right"></div>
+                    <h3 class="text-lg sm:text-xl font-bold tracking-wider uppercase text-gold-gradient px-2">Außenreinigung</h3>
+                    <div class="flex-1 divider-line-left"></div>
+                </div>
+
+                <div class="space-y-4">
+                    <!-- Basis Wäsche -->
+                    <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1.5 pr-2">
+                            <h4 class="text-lg font-bold text-white">Basis Wäsche</h4>
+                            <p class="text-sm text-neutral-300 leading-relaxed">
+                                Aussaugen des Innenraumes, Handwäsche (immer mit Heißwasser) inkl. Scheibenreinigung, Felgenreinigung, Reinigung der Türkanten
+                            </p>
+                        </div>
+                        <div class="sm:text-right shrink-0">
+                            <span class="inline-block text-lg sm:text-xl font-extrabold text-gold-gradient">ab 50 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Politur -->
+                    <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1.5 pr-2">
+                            <h4 class="text-lg font-bold text-white">Politur</h4>
+                            <p class="text-sm text-neutral-300 leading-relaxed">
+                                Politur zur Glanzaufhellung erfolgt inkl. Handwäsche und Felgenreinigung
+                            </p>
+                        </div>
+                        <div class="sm:text-right shrink-0">
+                            <span class="inline-block text-lg sm:text-xl font-extrabold text-gold-gradient">ab 150 €</span>
+                        </div>
+                    </div>
+
+                    <!-- 3-Schicht Politur -->
+                    <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1.5 pr-2">
+                            <h4 class="text-lg font-bold text-white">3-Schicht Politur</h4>
+                            <p class="text-sm text-neutral-300 leading-relaxed">
+                                Politur zur Kratzerentfernung erfolgt inkl. Handwäsche und Felgenreinigung
+                            </p>
+                        </div>
+                        <div class="sm:text-right shrink-0">
+                            <span class="inline-block text-lg sm:text-xl font-extrabold text-gold-gradient">ab 210 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Innenreinigung (wie auf Flyer unter Block 1 gelistet) -->
+                    <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1.5 pr-2">
+                            <h4 class="text-lg font-bold text-white">Innenreinigung</h4>
+                            <p class="text-sm text-neutral-300 leading-relaxed">
+                                Aussaugen des kompletten Innenraumes, Reinigung und Pflege der Kunststoffteile, Scheibenreinigung
+                            </p>
+                        </div>
+                        <div class="sm:text-right shrink-0">
+                            <span class="inline-block text-lg sm:text-xl font-extrabold text-gold-gradient">ab 120 €</span>
+                        </div>
+                    </div>
+
+                    <!-- Entfernung von Aufklebern -->
+                    <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                        <div class="space-y-1 pr-2">
+                            <h4 class="text-lg font-bold text-white">Entfernung von Aufklebern und Kleberesten mit Politur</h4>
+                            <p class="text-sm text-neutral-400">Schonende Beseitigung von Beschriftungen, Folienresten und Kleberückständen</p>
+                        </div>
+                        <div class="sm:text-right shrink-0">
+                            <span class="inline-block text-sm sm:text-base font-bold text-[#F3DF8A]">Preis je nach Aufwand</span>
+                        </div>
+                    </div>
+
+                    <!-- Scheinwerferaufbereitung & Motorwäsche im 2er Grid -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-base sm:text-lg font-bold text-white">Scheinwerferaufbereitung</h4>
+                                <p class="text-sm text-neutral-300 mt-1">je Scheinwerfer 40 €</p>
+                            </div>
+                            <span class="text-lg sm:text-xl font-extrabold text-gold-gradient shrink-0">40 €</span>
+                        </div>
+
+                        <div class="p-5 sm:p-6 rounded-2xl bg-[#111111] border border-white/5 hover:border-gold-subtle transition flex items-center justify-between gap-4">
+                            <div>
+                                <h4 class="text-base sm:text-lg font-bold text-white">Motorwäsche</h4>
+                                <p class="text-sm text-neutral-300 mt-1">mit 130° Heißwasser</p>
+                            </div>
+                            <span class="text-lg sm:text-xl font-extrabold text-gold-gradient shrink-0">40 €</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KATEGORIE 2: INNENREINIGUNG -->
+            <div class="mb-14">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="flex-1 divider-line-right"></div>
+                    <h3 class="text-lg sm:text-xl font-bold tracking-wider uppercase text-gold-gradient px-2">Innenreinigung</h3>
+                    <div class="flex-1 divider-line-left"></div>
+                </div>
+
+                <div class="p-6 sm:p-7 rounded-2xl bg-[#111111] border border-white/10 hover:border-gold-subtle transition flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+                    <div class="space-y-1.5 pr-2">
+                        <h4 class="text-lg sm:text-xl font-bold text-white">Intensive Innenreinigung</h4>
+                        <p class="text-sm text-neutral-300 leading-relaxed">
+                            Aussaugen des Innenraumes, Reinigung und Pflege der Kunststoffteile, Scheibenreinigung, Polsterreinigung bzw. Reinigung und Pflege von Ledersitzen, Dachreinigung
+                        </p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="inline-block text-xl sm:text-2xl font-extrabold text-gold-gradient">ab 200 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- KATEGORIE 3: KOMPLETT PAKET (Hervorgehoben) -->
+            <div class="mb-8">
+                <div class="flex items-center gap-4 mb-8">
+                    <div class="flex-1 divider-line-right"></div>
+                    <h3 class="text-lg sm:text-xl font-bold tracking-wider uppercase text-gold-gradient px-2">Komplett Paket</h3>
+                    <div class="flex-1 divider-line-left"></div>
+                </div>
+
+                <div class="p-6 sm:p-8 rounded-2xl bg-gradient-to-br from-[#161510] to-[#111111] border border-[#E2C13A]/40 shadow-xl shadow-[#E2C13A]/5 flex flex-col sm:flex-row sm:items-center justify-between gap-6">
+                    <div class="space-y-2 pr-2">
+                        <div class="inline-block px-3 py-1 rounded-full bg-[#E2C13A]/15 text-[#E2C13A] text-xs font-bold uppercase tracking-wider mb-1">
+                            Rundum-Sorglos-Aufbereitung
+                        </div>
+                        <h4 class="text-xl sm:text-2xl font-extrabold text-white">Intensivreinigung außen und innen</h4>
+                        <p class="text-sm sm:text-base text-neutral-300 leading-relaxed">
+                            Aussaugen des Innenraumes, Reinigung und Pflege der Kunststoffteile, Scheibenreinigung, Polsterreinigung bzw. Reinigung und Pflege von Ledersitzen, Dachreinigung, Handwäsche, 3-Schicht Politur, Felgenreinigung, Reinigung der Türkanten
+                        </p>
+                    </div>
+                    <div class="sm:text-right shrink-0">
+                        <span class="block text-xs text-neutral-400 uppercase tracking-wider">Komplettpreis</span>
+                        <span class="inline-block text-2xl sm:text-3xl font-extrabold text-gold-gradient">ab 400 €</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Preishinweis vom Flyer -->
+            <p class="text-center text-xs sm:text-sm text-neutral-400 italic max-w-lg mx-auto mt-8">
+                „Die Preise werden vor Ort individuell besprochen, da sie je nach Verschmutzung und Aufwand variieren.“
+            </p>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. GALERIE / UNSERE ARBEIT & SOCIAL MEDIA
+         ===================================================================== -->
+    <section id="galerie" class="py-16 sm:py-24">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#E2C13A]">Einblicke &amp; Ergebnisse</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Glanz bis ins kleinste Detail</h2>
+                <p class="text-neutral-400 mt-3 text-sm sm:text-base max-w-2xl mx-auto">
+                    Überzeugen Sie sich von der Qualität unserer Handarbeit. Ob Alltagsfahrzeug, Leasingrückläufer oder Liebhaberstück – wir holen den Neuwagenglanz zurück.
+                </p>
+            </div>
+
+            <!-- 6ER BILDER-RASTER:
+                 ANLEITUNG ZUM EINFÜGEN EIGENER FOTOS:
+                 Speichere deine Fotos (z. B. foto1.jpg bis foto6.jpg) im selben Ordner wie diese Datei.
+                 Ersetze in den 6 Karten unten einfach die Kommentare/Platzhalter-Boxen durch:
+                 <img src="foto1.jpg" alt="Beschreibung" class="w-full h-full object-cover group-hover:scale-105 transition duration-500"> -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
+                
+                <!-- Kachel 1 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto1.jpg" alt="3-Schicht Lackpolitur Westerstede" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 1</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Spiegelglanz nach 3-Schicht Politur</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Lackaufbereitung</span>
+                        <p class="text-sm font-semibold text-white">Tiefenglanz &amp; Kratzerentfernung</p>
+                    </div>
+                </div>
+
+                <!-- Kachel 2 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto2.jpg" alt="Innenraumaufbereitung Ledersitze" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 2</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Cockpit &amp; Lederpflege</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Innenraum</span>
+                        <p class="text-sm font-semibold text-white">Polster- &amp; Lederpflege</p>
+                    </div>
+                </div>
+
+                <!-- Kachel 3 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto3.jpg" alt="Felgenreinigung und Handwäsche" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 3</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Felgen &amp; Bremssättel sauber</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Details</span>
+                        <p class="text-sm font-semibold text-white">Felgenreinigung &amp; Türkanten</p>
+                    </div>
+                </div>
+
+                <!-- Kachel 4 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto4.jpg" alt="Scheinwerferaufbereitung" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 4</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Scheinwerfer Vorher / Nachher</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Klare Sicht</span>
+                        <p class="text-sm font-semibold text-white">Scheinwerferaufbereitung</p>
+                    </div>
+                </div>
+
+                <!-- Kachel 5 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto5.jpg" alt="Motorwäsche mit 130 Grad Heißwasser" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 5</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Sauberer Motorraum</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Motorraum</span>
+                        <p class="text-sm font-semibold text-white">130° Heißwasser-Reinigung</p>
+                    </div>
+                </div>
+
+                <!-- Kachel 6 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-[#121212] border border-white/10 hover:border-gold-subtle transition">
+                    <!-- HIER EIGENES FOTO EINFÜGEN: <img src="foto6.jpg" alt="Komplettaufbereitung Westerstede" class="w-full h-full object-cover"> -->
+                    <div class="w-full h-full flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white/[0.03] to-transparent">
+                        <svg class="w-10 h-10 text-[#E2C13A]/60 mb-3" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                        <span class="text-sm font-semibold text-neutral-300">Platzhalter Foto 6</span>
+                        <span class="text-xs text-neutral-500 mt-1">z.B. Komplett Paket Ergebnis</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-4 bg-gradient-to-t from-black/90 via-black/50 to-transparent">
+                        <span class="text-xs font-bold uppercase tracking-wider text-[#E2C13A]">Komplett Paket</span>
+                        <p class="text-sm font-semibold text-white">Innen &amp; Außen wie neu</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Social Media Verlinkung (Instagram & Facebook) -->
+            <div class="p-6 sm:p-8 rounded-2xl bg-[#111111] border border-gold-subtle flex flex-col md:flex-row items-center justify-between gap-6">
+                <div class="text-center md:text-left">
+                    <h3 class="text-xl font-bold text-white">Aktuelle Vorher-Nachher-Videos &amp; Projekte</h3>
+                    <p class="text-sm text-neutral-300 mt-1">
+                        Folgen Sie <strong class="text-white">@wst.autoaufbereitung</strong> auf Instagram und Facebook für regelmäßige Einblicke aus unserer Werkstatt in Westerstede.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center justify-center gap-3 shrink-0">
+                    <a href="https://www.instagram.com/wst.autoaufbereitung/" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-sm font-semibold transition flex items-center gap-2.5">
+                        <svg class="w-5 h-5 text-[#E2C13A] fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        <span>Instagram</span>
+                    </a>
+                    <a href="https://www.facebook.com/wst.autoaufbereitung" target="_blank" rel="noopener noreferrer" class="px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-white text-sm font-semibold transition flex items-center gap-2.5">
+                        <svg class="w-5 h-5 text-[#E2C13A] fill-current" viewBox="0 0 24 24"><path d="M22.675 0h-21.35c-.732 0-1.325.593-1.325 1.325v21.351c0 .731.593 1.324 1.325 1.324h11.495v-9.294h-3.128v-3.622h3.128v-2.671c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.463.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12v9.293h6.116c.73 0 1.323-.593 1.323-1.325v-21.35c0-.732-.593-1.325-1.325-1.325z"/></svg>
+                        <span>Facebook</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. WARUM WST AUTOAUFBEREITUNG (SEO-Text & Qualitätsversprechen)
+         ===================================================================== -->
+    <section id="qualitaet" class="py-16 sm:py-20 bg-[#0B0B0B] border-y border-white/5">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="p-6 rounded-2xl bg-[#111111] border border-white/5">
+                    <div class="w-11 h-11 rounded-xl bg-[#E2C13A]/15 text-[#E2C13A] flex items-center justify-center font-bold text-lg mb-4">01</div>
+                    <h3 class="text-lg font-bold text-white mb-2">100 % Handarbeit &amp; Heißwasser</h3>
+                    <p class="text-sm text-neutral-400 leading-relaxed">
+                        Keine kratzenden Bürstenwaschanlagen: Wir waschen jedes Fahrzeug schonend von Hand mit Heißwasser und hochwertigen Pflegeprodukten.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-[#111111] border border-white/5">
+                    <div class="w-11 h-11 rounded-xl bg-[#E2C13A]/15 text-[#E2C13A] flex items-center justify-center font-bold text-lg mb-4">02</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Werterhalt &amp; Leasingrückgabe</h3>
+                    <p class="text-sm text-neutral-400 leading-relaxed">
+                        Eine professionelle Aufbereitung vor dem Autoverkauf oder der Leasingrückgabe zahlt sich sofort aus und steigert den Wert Ihres Fahrzeugs spürbar.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl bg-[#111111] border border-white/5">
+                    <div class="w-11 h-11 rounded-xl bg-[#E2C13A]/15 text-[#E2C13A] flex items-center justify-center font-bold text-lg mb-4">03</div>
+                    <h3 class="text-lg font-bold text-white mb-2">Zentral für Westerstede &amp; Oldenburg</h3>
+                    <p class="text-sm text-neutral-400 leading-relaxed">
+                        Unsere Werkstatt in der Langebrügger Straße 14 in Westerstede ist für Kunden aus dem gesamten Ammerland sowie aus Oldenburg schnell und bequem erreichbar.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. KONTAKT, ÖFFNUNGSZEITEN & DSGVO-KONFORME ANFAHRT
+         ===================================================================== -->
+    <section id="kontakt" class="py-16 sm:py-24">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.25em] text-[#E2C13A]">Standort &amp; Erreichbarkeit</span>
+                <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-2">Kontakt &amp; Anfahrt</h2>
+                <p class="text-neutral-400 mt-3 text-sm sm:text-base">
+                    Vereinbaren Sie jetzt unverbindlich Ihren Wunschtermin – telefonisch, per WhatsApp oder direkt vor Ort.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                
+                <!-- Linke Karte: Kontaktdaten & Öffnungszeiten -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-[#111111] border border-white/10 space-y-8">
+                    <div>
+                        <h3 class="text-lg font-bold text-gold-gradient uppercase tracking-wider mb-3">Adresse</h3>
+                        <p class="text-white font-semibold text-lg">WST Autoaufbereitung</p>
+                        <p class="text-neutral-300 text-sm">Inhaber: Murat Zurna</p>
+                        <p class="text-neutral-300 mt-1">Langebrügger Straße 14<br>26655 Westerstede</p>
+                    </div>
+
+                    <div class="divider-line"></div>
+
+                    <div>
+                        <h3 class="text-lg font-bold text-gold-gradient uppercase tracking-wider mb-3">Telefon &amp; WhatsApp</h3>
+                        <a href="tel:+4915228122562" class="text-xl sm:text-2xl font-extrabold text-white hover:text-[#E2C13A] transition block">
+                            01522 8122562
+                        </a>
+                        <p class="text-xs text-neutral-400 mt-1">Klicken zum direkten Anrufen oder Nachricht senden</p>
+                    </div>
+
+                    <div class="divider-line"></div>
+
+                    <div>
+                        <h3 class="text-lg font-bold text-gold-gradient uppercase tracking-wider mb-3">Öffnungszeiten</h3>
+                        <ul class="space-y-2 text-sm sm:text-base">
+                            <li class="flex justify-between text-neutral-200">
+                                <span>Montag – Freitag:</span>
+                                <span class="font-semibold text-white">08:00 – 18:00 Uhr</span>
+                            </li>
+                            <li class="flex justify-between text-neutral-200">
+                                <span>Samstag:</span>
+                                <span class="font-semibold text-white">ab 09:00 Uhr</span>
+                            </li>
+                            <li class="flex justify-between text-neutral-400">
+                                <span>Sonntag:</span>
+                                <span>Geschlossen</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Rechte Karte: DSGVO-konforme Anfahrtsbox (Kein abmahngefährdetes Google-iFrame!) -->
+                <div class="p-6 sm:p-8 rounded-2xl bg-[#111111] border border-gold-subtle flex flex-col justify-between relative overflow-hidden">
+                    <!-- Dekorative stilisierte Straßenlinien im Hintergrund -->
+                    <svg class="absolute inset-0 w-full h-full opacity-10 pointer-events-none" viewBox="0 0 400 400" fill="none">
+                        <path d="M-20 120 Q 150 140, 220 220 T 440 310" stroke="#E2C13A" stroke-width="3"/>
+                        <path d="M80 -20 Q 120 160, 210 210 T 320 420" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 6"/>
+                        <circle cx="215" cy="215" r="45" stroke="#E2C13A" stroke-width="1.5"/>
+                    </svg>
+
+                    <div class="relative z-10">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#E2C13A]/15 text-[#E2C13A] text-xs font-bold uppercase tracking-wider mb-4">
+                            Anfahrt &amp; Lage
+                        </div>
+                        <h3 class="text-2xl font-extrabold text-white mb-3">
+                            So finden Sie uns in Westerstede
+                        </h3>
+                        <p class="text-sm sm:text-base text-neutral-300 leading-relaxed mb-6">
+                            Unsere Werkstatt befindet sich in der <strong class="text-white">Langebrügger Straße 14 in 26655 Westerstede</strong>.
+                        </p>
+
+                        <div class="space-y-3 text-sm text-neutral-300 bg-black/50 p-4 rounded-xl border border-white/10 mb-8">
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#E2C13A] font-bold">&rarr;</span>
+                                <span><strong class="text-white">Aus Richtung Oldenburg:</strong> Über die A28 (Abfahrt Westerstede) in ca. 20 Minuten erreichbar.</span>
+                            </div>
+                            <div class="flex items-start gap-3">
+                                <span class="text-[#E2C13A] font-bold">&rarr;</span>
+                                <span><strong class="text-white">Aus dem Ammerland:</strong> Zentrale Lage direkt in Westerstede mit Parkmöglichkeiten direkt vor Ort.</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Externer Link zu Google Maps (100% DSGVO-konform, da Daten erst nach Klick übertragen werden) -->
+                    <div class="relative z-10">
+                        <a href="https://maps.google.com/?q=Langebrügger+Straße+14,+26655+Westerstede" target="_blank" rel="noopener noreferrer" class="w-full bg-gold-gradient font-bold text-sm sm:text-base px-6 py-4 rounded-xl shadow-lg transition flex items-center justify-center gap-2.5">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+                            <span>Route in Google Maps öffnen</span>
+                        </a>
+                        <p class="text-[11px] text-neutral-500 text-center mt-2.5">
+                            Externer Link zu Google Maps (öffnet in neuem Tab)
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         7. FOOTER & RECHTLICHES (Impressum & Datenschutz Modals)
+         ===================================================================== -->
+    <footer class="bg-[#050505] border-t border-white/10 py-10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-neutral-400">
+            <div>
+                &copy; <span id="currentYear"></span> WST Autoaufbereitung &ndash; Murat Zurna. Alle Rechte vorbehalten.
+            </div>
+            <div class="flex items-center gap-6">
+                <button type="button" onclick="openModal('impressumModal')" class="hover:text-[#E2C13A] transition underline underline-offset-4">
+                    Impressum
+                </button>
+                <button type="button" onclick="openModal('datenschutzModal')" class="hover:text-[#E2C13A] transition underline underline-offset-4">
+                    Datenschutzerklärung
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         MODAL: IMPRESSUM (Bitte noch E-Mail-Adresse ergänzen!)
+         ===================================================================== -->
+    <div id="impressumModal" class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="impressumTitle">
+        <div class="bg-[#121212] border border-gold-subtle rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between p-5 sm:p-6 border-b border-white/10">
+                <h3 id="impressumTitle" class="text-xl font-bold text-gold-gradient">Impressum</h3>
+                <button type="button" onclick="closeModal('impressumModal')" aria-label="Schließen" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white">
+                    ✕
+                </button>
+            </div>
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-4 text-sm text-neutral-300 leading-relaxed">
+                <h4 class="font-bold text-white text-base">Angaben gemäß § 5 DDG (Digitale-Dienste-Gesetz)</h4>
+                <p>
+                    <strong class="text-white">WST Autoaufbereitung</strong><br>
+                    Inhaber: Murat Zurna<br>
+                    Langebrügger Straße 14<br>
+                    26655 Westerstede
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">Kontakt</h4>
+                <p>
+                    Telefon: 01522 8122562<br>
+                    E-Mail: <span class="text-[#E2C13A] font-semibold">[BITTE E-MAIL-ADRESSE EINFÜGEN, z.B. info@wst-autoaufbereitung.de]</span>
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">Umsatzsteuer-ID / Wirtschafts-Identifikationsnummer</h4>
+                <p>
+                    <span class="text-[#E2C13A]">[FALLS VORHANDEN: USt-IdNr. gemäß § 27 a Umsatzsteuergesetz einfügen – falls Kleinunternehmer nach § 19 UStG ohne USt-IdNr., diesen Absatz einfach löschen]</span>
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">Verantwortlich für den Inhalt nach § 18 Abs. 2 MStV</h4>
+                <p>
+                    Murat Zurna<br>
+                    Langebrügger Straße 14<br>
+                    26655 Westerstede
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">EU-Streitschlichtung &amp; Verbraucherstreitbeilegung</h4>
+                <p>
+                    Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer Verbraucherschlichtungsstelle teilzunehmen.
+                </p>
+            </div>
+            <div class="p-4 border-t border-white/10 text-right">
+                <button type="button" onclick="closeModal('impressumModal')" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-sm font-semibold">
+                    Schließen
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         MODAL: DATENSCHUTZERKLÄRUNG
+         ===================================================================== -->
+    <div id="datenschutzModal" class="fixed inset-0 z-50 hidden modal-backdrop flex items-center justify-center p-4" role="dialog" aria-modal="true" aria-labelledby="datenschutzTitle">
+        <div class="bg-[#121212] border border-gold-subtle rounded-2xl max-w-2xl w-full max-h-[85vh] flex flex-col shadow-2xl">
+            <div class="flex items-center justify-between p-5 sm:p-6 border-b border-white/10">
+                <h3 id="datenschutzTitle" class="text-xl font-bold text-gold-gradient">Datenschutzerklärung</h3>
+                <button type="button" onclick="closeModal('datenschutzModal')" aria-label="Schließen" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-neutral-300 hover:text-white">
+                    ✕
+                </button>
+            </div>
+            <div class="p-5 sm:p-6 overflow-y-auto space-y-4 text-sm text-neutral-300 leading-relaxed">
+                <h4 class="font-bold text-white text-base">1. Datenschutz auf einen Blick</h4>
+                <p>
+                    Der Schutz Ihrer persönlichen Daten ist uns ein wichtiges Anliegen. Diese Website ist als reine Informationsseite konzipiert. Wir setzen <strong class="text-white">keine Tracking-Cookies</strong>, keine Analyse-Tools (wie Google Analytics) und keine direkt eingebetteten Drittanbieter-Karten ein.
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">2. Verantwortliche Stelle</h4>
+                <p>
+                    WST Autoaufbereitung<br>
+                    Inhaber: Murat Zurna<br>
+                    Langebrügger Straße 14, 26655 Westerstede<br>
+                    Telefon: 01522 8122562<br>
+                    E-Mail: <span class="text-[#E2C13A] font-semibold">[BITTE E-MAIL-ADRESSE EINFÜGEN]</span>
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">3. Hosting &amp; Server-Log-Dateien</h4>
+                <p>
+                    Beim Aufruf dieser Website erhebt und speichert der Hosting-Anbieter automatisch Informationen in sogenannten Server-Log-Dateien, die Ihr Browser automatisch übermittelt (IP-Adresse, Datum und Uhrzeit der Anfrage, Browsertyp und Betriebssystem). Diese Daten sind technisch erforderlich, um die Website sicher und stabil auszuliefern (Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO).
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">4. Kontaktaufnahme per Telefon oder WhatsApp</h4>
+                <p>
+                    Wenn Sie per Telefon oder über den verlinkten WhatsApp-Button Kontakt mit uns aufnehmen, werden Ihre Angaben inklusive der von Ihnen angegebenen Kontaktdaten zwecks Bearbeitung Ihrer Terminanfrage bei uns gespeichert (Art. 6 Abs. 1 lit. b DSGVO). Bei der Nutzung von WhatsApp gelten zudem die Datenschutzbestimmungen der WhatsApp Ireland Limited.
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">5. Externe Links (Google Maps, Instagram, Facebook)</h4>
+                <p>
+                    Diese Website enthält Verlinkungen zu externen Diensten (Google Maps für die Routenplanung sowie Instagram und Facebook). Erst wenn Sie aktiv auf einen dieser Links klicken, werden Sie auf die jeweilige Plattform weitergeleitet und Daten an deren Server übertragen.
+                </p>
+
+                <h4 class="font-bold text-white text-base pt-2">6. Ihre Rechte</h4>
+                <p>
+                    Sie haben im Rahmen der geltenden gesetzlichen Bestimmungen jederzeit das Recht auf unentgeltliche Auskunft über Ihre gespeicherten personenbezogenen Daten, deren Herkunft und Empfänger sowie ein Recht auf Berichtigung oder Löschung dieser Daten.
+                </p>
+            </div>
+            <div class="p-4 border-t border-white/10 text-right">
+                <button type="button" onclick="closeModal('datenschutzModal')" class="px-5 py-2.5 rounded-xl bg-white/10 hover:bg-white/15 text-white text-sm font-semibold">
+                    Schließen
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- =====================================================================
+         JAVASCRIPT (Navigation, Modals & Jahreszahl)
+         ===================================================================== -->
+    <script>
+        // Aktuelles Jahr im Footer setzen
+        document.getElementById('currentYear').textContent = new Date().getFullYear();
+
+        // Mobile Menü Steuerung
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileMenu = document.getElementById('mobileMenu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Modal Funktionen für Impressum & Datenschutz
+        function openModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.remove('hidden');
+                document.body.style.overflow = 'hidden';
+            }
+        }
+
+        function closeModal(modalId) {
+            const modal = document.getElementById(modalId);
+            if (modal) {
+                modal.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        }
+
+        // Schließen bei Klick außerhalb des Modal-Fensters oder ESC-Taste
+        window.addEventListener('click', (e) => {
+            if (e.target.classList.contains('modal-backdrop')) {
+                e.target.classList.add('hidden');
+                document.body.style.overflow = '';
+            }
+        });
+
+        window.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') {
+                document.querySelectorAll('.modal-backdrop').forEach(modal => {
+                    modal.classList.add('hidden');
+                });
+                document.body.style.overflow = '';
+            }
+        });
+    </script>
+</body>
+</html>
