@@ -1,4 +1,5 @@
 (() => {
+    const opening = document.querySelector('.opening-flow');
     const hero = document.getElementById('top');
     const story = document.getElementById('handwerk');
     const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
@@ -6,21 +7,20 @@
 
     function updateTransition() {
         frame = null;
-        if (!hero || !story) return;
+        if (!opening || !hero || !story) return;
 
         if (motionPreference.matches) {
-            hero.style.removeProperty('--hero-image-shift');
-            hero.style.removeProperty('--hero-light-shift');
-            story.style.removeProperty('--story-entry-shift');
+            opening.style.removeProperty('--opening-image-shift');
+            opening.style.removeProperty('--opening-image-scale');
+            opening.style.removeProperty('--opening-light-shift');
             return;
         }
 
         const heroRect = hero.getBoundingClientRect();
         const heroProgress = Math.max(0, Math.min(1, -heroRect.top / heroRect.height));
-        const storyProgress = Math.max(0, Math.min(1, 1 - story.getBoundingClientRect().top / window.innerHeight));
-        hero.style.setProperty('--hero-image-shift', `${heroProgress * 8}vh`);
-        hero.style.setProperty('--hero-light-shift', `${heroProgress * 4}vh`);
-        story.style.setProperty('--story-entry-shift', `${(1 - storyProgress) * 10}vh`);
+        opening.style.setProperty('--opening-image-shift', `${heroProgress * 24}vh`);
+        opening.style.setProperty('--opening-image-scale', `${1.1 - heroProgress * 0.1}`);
+        opening.style.setProperty('--opening-light-shift', `${heroProgress * 8}vh`);
     }
 
     function scheduleTransition() {
