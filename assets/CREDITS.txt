@@ -1,0 +1,23 @@
+Images are local copies downloaded from Pexels and used under the Pexels License:
+https://www.pexels.com/license/
+
+The Pexels License permits free personal and commercial use; attribution is not
+required. These are illustrative stock photos, not photos of WST customers or work.
+
+Local file: assets/pexels-6873088.jpg
+Source: https://images.pexels.com/photos/6873088/pexels-photo-6873088.jpeg
+
+Local file: assets/pexels-6873089.jpg
+Source: https://images.pexels.com/photos/6873089/pexels-photo-6873089.jpeg
+
+Local file: assets/pexels-6873090.jpg
+Source: https://images.pexels.com/photos/6873090/pexels-photo-6873090.jpeg
+
+Local file: assets/pexels-6873097.jpg
+Source: https://images.pexels.com/photos/6873097/pexels-photo-6873097.jpeg
+
+Local file: assets/pexels-6873098.jpg
+Source: https://images.pexels.com/photos/6873098/pexels-photo-6873098.jpeg
+
+Local file: assets/pexels-6873100.jpg
+Source: https://images.pexels.com/photos/6873100/pexels-photo-6873100.jpeg
