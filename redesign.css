@@ -179,23 +179,25 @@ header nav a { font-size: .75rem; letter-spacing: .04em; }
 }
 
 #leistungen, #galerie, #qualitaet, #kontakt { padding-top: clamp(5rem, 9vw, 9rem); padding-bottom: clamp(5rem, 9vw, 9rem); }
-#leistungen { background: #eae7df; color: #171a16; }
-#leistungen h2, #leistungen h4 { color: #171a16; }
+#leistungen { position: relative; z-index: 1; background: #101310; color: var(--wst-paper); }
+#leistungen h2, #leistungen h4 { color: var(--wst-paper); }
 #leistungen h2, #galerie h2, #kontakt h2 { font-size: clamp(2.4rem, 4.5vw, 4.5rem); letter-spacing: -.05em; line-height: 1.05; }
-#leistungen > div > div:first-child p, #leistungen > div > p { color: #5b5d54; }
-#leistungen h3 { background: none; color: #73603b; -webkit-text-fill-color: currentColor; }
+#leistungen > div > div:first-child p, #leistungen > div > p { color: #c9c8bf; }
+#leistungen h3 { background: none; color: #dfc686; -webkit-text-fill-color: currentColor; }
+#leistungen .text-link { color: #f2e6c6; border-color: var(--wst-gold); }
 #leistungen .rounded-2xl {
     border: 0;
-    border-bottom: 1px solid #c9c7bc;
+    border-bottom: 1px solid #45483e;
     border-radius: 0;
     background: transparent;
     box-shadow: none;
 }
-#leistungen .rounded-2xl p { color: #52564e; }
-#leistungen .rounded-2xl .text-gold-gradient { background: none; color: #746038; -webkit-text-fill-color: currentColor; }
-#leistungen .rounded-2xl .text-\[\#F3DF8A\] { color: #746038; }
-#leistungen .rounded-2xl .text-\[\#E2C13A\], #leistungen .rounded-2xl .text-neutral-400 { color: #685630; }
-#leistungen .divider-line-left, #leistungen .divider-line-right { background: #c4bdab; }
+#leistungen .rounded-2xl p { color: #c9c8bf; }
+#leistungen .rounded-2xl .text-gold-gradient { background: none; color: #dfc686; -webkit-text-fill-color: currentColor; }
+#leistungen .rounded-2xl .text-\[\#F3DF8A\] { color: #f3df8a; }
+#leistungen .rounded-2xl .text-\[\#E2C13A\] { color: #dfc686; }
+#leistungen .rounded-2xl .text-neutral-400 { color: #c9c8bf; }
+#leistungen .divider-line-left, #leistungen .divider-line-right { background: #595442; }
 
 #galerie { background: #111411; }
 #galerie .group { border-radius: 0; background: #2b302a; }
